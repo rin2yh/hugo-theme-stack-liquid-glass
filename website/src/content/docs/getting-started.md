@@ -7,13 +7,13 @@ This page walks through installing the theme and writing the smallest possible `
 
 ## Requirements
 
-- Hugo **extended** `>= 0.146.0`. The theme uses Hugo Pipes (`resources.Concat`, `resources.Minify`, `resources.Fingerprint`) which require the extended build.
+- Hugo **extended** `>= 0.158.0`. The theme uses Hugo Pipes (`resources.Concat`, `resources.Minify`, `resources.Fingerprint`) which require the extended build.
 
 Verify your installation:
 
 ```bash
 hugo version
-# hugo v0.146.0+extended ...
+# hugo v0.158.0+extended ...
 ```
 
 ## Install
@@ -42,7 +42,7 @@ theme = "stack-liquid-glass"
 
 ```toml
 baseURL = "https://example.com/"
-languageCode = "en"
+locale = "en"
 title = "My Site"
 theme = "stack-liquid-glass"
 hasCJKLanguage = false

@@ -1,5 +1,5 @@
 baseURL = "/"
-languageCode = "en"
+locale = "en"
 title = "Stack Liquid Glass — Demo"
 theme = "stack-liquid-glass"
 hasCJKLanguage = true
