@@ -7,13 +7,13 @@ description: Stack Liquid Glass をインストールし、最小構成の Hugo 
 
 ## 必要環境
 
-- Hugo **extended** `>= 0.146.0`。テーマは Hugo Pipes（`resources.Concat`、`resources.Minify`、`resources.Fingerprint`）を使用するため、extended 版が必要です。
+- Hugo **extended** `>= 0.158.0`。テーマは Hugo Pipes（`resources.Concat`、`resources.Minify`、`resources.Fingerprint`）を使用するため、extended 版が必要です。
 
 バージョン確認:
 
 ```bash
 hugo version
-# hugo v0.146.0+extended ...
+# hugo v0.158.0+extended ...
 ```
 
 ## インストール
@@ -42,7 +42,7 @@ theme = "stack-liquid-glass"
 
 ```toml
 baseURL = "https://example.com/"
-languageCode = "ja"
+locale = "ja"
 title = "My Site"
 theme = "stack-liquid-glass"
 hasCJKLanguage = true

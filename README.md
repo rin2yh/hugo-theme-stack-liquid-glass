@@ -23,7 +23,7 @@ Full usage documentation (English / 日本語) is published at:
 
 ## Requirements
 
-- Hugo **extended** `>= 0.146.0`
+- Hugo **extended** `>= 0.158.0`
 
 ## Installation
 
